@@ -1,4 +1,4 @@
-This is a small writeup of how to use the various features in Zombie:Reborn.
+This is a small writeup of how to use the various features in Lua Zombie:Reborn.
 
 ***
 ## RespawnToggle
